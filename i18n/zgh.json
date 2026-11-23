@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Daoudsfouli"
+		]
+	},
+	"onyx-personaltools-userpage": "ⵜⴰⵙⵏⴰ ⵏ ⵓⵏⵙⵎⵔⴰⵙ",
+	"onyx-personaltools-usertalk": "ⴰⵎⵙⴰⵡⴰⵍ ⵏ ⵓⵏⵙⵎⵔⴰⵙ",
+	"onyx-personaltools-anontalk": "ⵜⴰⵙⵏⴰ ⵏ ⴰⵎⵙⴰⵡⴰⵍ",
+	"onyx-actions-talk": "ⴰⵎⵙⴰⵡⴰⵍ",
+	"onyx-actions-cancel": "ⵙⵙⵔ",
+	"onyx-actions-back": "ⴰⵖⵓⵍ",
+	"onyx-actions-backtopage": "ⵙⴰⵍ ⵖⵔ $1",
+	"onyx-sidebar-label": "ⴰⴼⴳⴳⴰⴳ ⴰⵙⴳⵡⴰⵏ"
+}
