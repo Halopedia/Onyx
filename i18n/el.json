@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Jimkats"
+		]
+	},
+	"onyx-notifications-nonotifs": "Δεν έχετε νέες ειδοποιήσεις!",
+	"onyx-notifications-nomessages": "Δεν έχετε νέα μηνύματα!",
+	"onyx-personaltools-anonusername": "Ανώνυμος",
+	"onyx-personaltools-userpage": "Σελίδα χρήστη",
+	"onyx-personaltools-usertalk": "Συζήτηση χρήστη",
+	"onyx-personaltools-anontalk": "Σελίδα συζήτησης",
+	"onyx-actions-talk": "Συζήτηση",
+	"onyx-actions-addsection": "Προσθήκη νέας ενότητας",
+	"onyx-actions-cancel": "Ακύρωση",
+	"onyx-actions-back": "Πίσω",
+	"onyx-actions-backtopage": "Πίσω σε $1",
+	"onyx-sidebar-label": "Πλαϊνή μπάρα",
+	"onyx-sidebar-tooltip": "Επέκταση ή σύμπτυξη της πλαϊνής μπάρας",
+	"onyx-pagecontents-backtotop": "Πίσω στην κορυφή"
+}
